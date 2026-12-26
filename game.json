@@ -1,0 +1,13 @@
+{
+  "repo": "Payday2iOS",
+  "revision": "fa653bd146af93fff037bfb426b50773e26ab18d",
+  "title": "PAYDAY 2",
+  "disc": "1",
+  "media": "53E88EFA",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "34364d3e03f0ea3d2d738c744d28d3664370e19515438b5b26c79445c30743b1"
+    }
+  ]
+}
